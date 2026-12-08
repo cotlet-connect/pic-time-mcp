@@ -117,7 +117,7 @@ These are real jobs Pic-Time users asked about. Cotlet lets ChatGPT, Claude or a
 
 #### How do I connect Pic-Time to HoneyBook so a gallery is created when a client books and I can pull images back into the client file?
 
-Partly. Pic-Time's help centre lists a HoneyBook integration. With Cotlet, your agent reads new booked clients in HoneyBook and creates the gallery in Pic-Time, both signed in in your Cloud Browser. Nothing is created until you say yes.
+Yes. Pic-Time's help centre lists a HoneyBook integration. With Cotlet, an automation checks new booked clients in HoneyBook every hour in the cloud, creates the gallery in Pic-Time and adds the gallery link to the client file. Nothing is created until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Take the clients who booked in HoneyBook this week and create a Pic-Time gallery for each with the client name. Show me the list first."
 
@@ -125,7 +125,7 @@ As an API endpoint: Yes. Save the booking-to-gallery step as an endpoint in Cotl
 
 #### How do I connect Pic-Time to Studio Ninja so galleries link to each job and Pic-Time print orders land in my income records?
 
-Partly. Pic-Time's help centre has a Studio Ninja page, and Studio Ninja says it copies Pic-Time orders to Xero or QuickBooks. With Cotlet, your agent lists Pic-Time orders missing from your income records and adds them. Nothing is added until you say yes.
+Yes. Pic-Time's help centre has a Studio Ninja page, and Studio Ninja says it copies Pic-Time orders to Xero or QuickBooks. With Cotlet, an automation checks Pic-Time orders every day in the cloud and adds the missing ones to your income records. Nothing is added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List this month's Pic-Time print orders that are not in my Studio Ninja income records and show client, date and total."
 
@@ -223,7 +223,7 @@ Ask your agent: "Set downloads to on and the expiry to December 2027 for every P
 
 #### How do I automatically reopen an archived Pic-Time gallery for a past client and send them an invoice for the reopening fee?
 
-Partly. Pic-Time has an Unarchive step for older galleries. With Cotlet, your agent unarchives the gallery you name and drafts the invoice for your reopening fee in QuickBooks or your invoicing tool. Nothing changes or is sent until you say yes.
+Yes. Pic-Time has an Unarchive step for older galleries. With Cotlet, your agent unarchives the gallery you name and sends the invoice for your reopening fee from QuickBooks or your invoicing tool. Nothing is changed or sent until you say yes, then it does both steps itself.
 
 Ask your agent: "Unarchive the Hartley wedding gallery in Pic-Time and draft a reopening fee invoice for Anna in QuickBooks. Show me both first."
 
@@ -261,7 +261,7 @@ As an API endpoint: Yes. Save the gallery and client pairing as an endpoint in C
 
 #### Can AI answer my clients' questions about downloading Pic-Time photos to their phone or Google Photos?
 
-Partly. Pic-Time has help pages on client downloads and on saving to Google Photos. With Cotlet, your agent reads the client's email in your inbox and drafts a reply with those steps for that gallery. Nothing is sent until you say yes.
+Yes. Pic-Time has help pages on client downloads and on saving to Google Photos. With Cotlet, an automation reads new client emails in your webmail every 15 minutes in the cloud and replies with the steps for that gallery. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read the latest client email about downloading photos and draft a reply with the steps to save the gallery to a phone or Google Photos."
 
@@ -277,7 +277,7 @@ As an API endpoint: Yes. Save the status list as an endpoint in Cotlet and call 
 
 #### Can AI pick highlight photos and sort a Pic-Time gallery into scenes, and keep that order when I republish from Lightroom?
 
-Partly. Pic-Time has its own AI Photo Filter and AI search for clients. With Cotlet, your agent can arrange a gallery's photos by the scenes you name. Choosing the best shots by eye is your call, and a Lightroom republish happens on your computer. Nothing changes until you say yes.
+Partly. Pic-Time has its own AI Photo Filter and AI search for clients. With Cotlet, your agent sorts a gallery's photos into the scenes you name. Choosing the best shots by eye is your call, and a Lightroom republish happens on your computer. Nothing changes until you say yes.
 
 Ask your agent: "Sort the Hartley wedding gallery in Pic-Time into the scenes Getting ready, Ceremony and Reception from the photo times. Show me the plan first."
 
@@ -293,7 +293,7 @@ As an API endpoint: Yes. Save the favourites read as an endpoint in Cotlet that 
 
 #### How do I put my Pic-Time galleries and portfolio on my own WordPress or Squarespace site without a slow embed?
 
-Partly. Pic-Time has a Portfolio Page embed and a Pic-Time Connect WordPress plugin. With Cotlet, your agent reads your public galleries in Pic-Time and adds the pages or links in your WordPress or Squarespace admin. Page speed is set by the embed. Nothing is published until you say yes.
+Partly. Pic-Time has a Portfolio Page embed and a Pic-Time Connect WordPress plugin. With Cotlet, your agent reads your public galleries in Pic-Time and adds the pages or links in your WordPress or Squarespace admin. Cotlet cannot change how fast the embed loads. Nothing is published until you say yes.
 
 Ask your agent: "List my public Pic-Time galleries and add a link page for each to my WordPress site as a draft. Show me the list first."
 
